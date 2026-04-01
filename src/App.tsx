@@ -2,6 +2,7 @@ import './Components/Car';
 import './App.css'
 import Car from './Components/Car';
 import Events from './Components/Events';
+import Phone from './Components/Phone';
 
 
 function App() {
@@ -11,7 +12,9 @@ function App() {
     <>
       <Car model={carinfo.model} />
       <Events />
+      <Phone />
     </>
+
   )
 }
 
