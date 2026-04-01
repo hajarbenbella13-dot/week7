@@ -1,14 +1,14 @@
 import React from "react";
 
+
 function Phone() {
 
    const [brand] = React.useState("Samsung");
    const [model] = React.useState("Galaxy S20");
-   const [color] = React.useState("black");
+   const [color, setColor] = React.useState("black");
    const [year] = React.useState(2020);
-   const [changeColor , setChangeColor] = React.useState(color);
    const handleChangeColor = () => {
-    setChangeColor(changeColor === "black" ? "red" : "black");
+   setColor("bleu");
    }
 
 

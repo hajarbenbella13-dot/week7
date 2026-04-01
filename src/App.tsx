@@ -3,6 +3,8 @@ import './App.css'
 import Car from './Components/Car';
 import Events from './Components/Events';
 import Phone from './Components/Phone';
+import color from './Components/Color';
+import Color from './Components/Color';
 
 
 function App() {
@@ -13,6 +15,7 @@ function App() {
       <Car model={carinfo.model} />
       <Events />
       <Phone />
+      <Color />
     </>
 
   )
